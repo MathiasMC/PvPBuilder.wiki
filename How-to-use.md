@@ -18,6 +18,30 @@ face: (1) faces to you (2) faces right from you (3) faces left from you (4) face
 
 `<+x> <+y> <+z> <-x> <-y> <-z> <overwrite> <delay-placed> <delay-disappear> <face>`
 
+# Run commands on block place, remove
+You can add to an block like this
+```
+block1:
+  material: ''
+  options: ''
+  commands:
+    set:
+      commands:
+        - command
+      random-commands:
+        amount: 1
+        list:
+         - command
+    remove:
+      commands:
+        - command
+      random-commands:
+        amount: 1
+        list:
+         - command
+```
+
+
 # Area
 You can make an selection when a block file is building to add commands run when player is inside a area
 
