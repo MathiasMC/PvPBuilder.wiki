@@ -18,6 +18,10 @@ face: (1) faces to you (2) faces right from you (3) faces left from you (4) face
 
 `<+x> <+y> <+z> <-x> <-y> <-z> <overwrite> <delay-placed> <delay-disappear> <face>`
 
+<p align="center">
+<img src="https://i.imgur.com/01pl1Gx.jpg">
+</p>
+
 # Run commands on block place, remove
 You can add to an block like this
 ```
