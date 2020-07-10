@@ -16,7 +16,9 @@ delay-disappear: 20 is 1 second
 
 face: (1) faces to you (2) faces right from you (3) faces left from you (4) faces away from you
 
-`<+x> <+y> <+z> <-x> <-y> <-z> <overwrite> <delay-placed> <delay-disappear> <face>`
+RememberOriginalBlock: Remember original block for it to set it back to the block that was before (true or false optional if no more arguments) (Coming in version 1.2.1)
+
+`<+x> <+y> <+z> <-x> <-y> <-z> <overwrite> <delay-placed> <delay-disappear> <face> <RememberOriginalBlock>`
 
 <p align="center">
 <img src="https://i.imgur.com/01pl1Gx.jpg">
